@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.pth
+*.npy
+*.log
+.DS_Store
+outputs/
+checkpoints/
+generated_cases/

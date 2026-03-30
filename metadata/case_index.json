@@ -1,0 +1,62 @@
+[
+  {
+    "case_name": "case_0001",
+    "template_source": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/template_case",
+    "U_peak_scale": 0.8,
+    "period_scale": 0.8,
+    "nu": 3.5e-06,
+    "endTime": 2.0,
+    "writeInterval": 0.05,
+    "generation_timestamp": "2026-03-29T03:43:02Z"
+  },
+  {
+    "case_name": "case_0002",
+    "template_source": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/template_case",
+    "U_peak_scale": 0.8,
+    "period_scale": 1.0,
+    "nu": 3.5e-06,
+    "endTime": 2.0,
+    "writeInterval": 0.05,
+    "generation_timestamp": "2026-03-29T03:43:02Z"
+  },
+  {
+    "case_name": "case_0003",
+    "template_source": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/template_case",
+    "U_peak_scale": 1.0,
+    "period_scale": 0.8,
+    "nu": 3.5e-06,
+    "endTime": 2.0,
+    "writeInterval": 0.05,
+    "generation_timestamp": "2026-03-29T03:43:02Z"
+  },
+  {
+    "case_name": "case_0004",
+    "template_source": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/template_case",
+    "U_peak_scale": 1.0,
+    "period_scale": 1.0,
+    "nu": 3.5e-06,
+    "endTime": 2.0,
+    "writeInterval": 0.05,
+    "generation_timestamp": "2026-03-29T03:43:02Z"
+  },
+  {
+    "case_name": "case_0005",
+    "template_source": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/template_case",
+    "U_peak_scale": 1.2,
+    "period_scale": 0.8,
+    "nu": 3.5e-06,
+    "endTime": 2.0,
+    "writeInterval": 0.05,
+    "generation_timestamp": "2026-03-29T03:43:02Z"
+  },
+  {
+    "case_name": "case_0006",
+    "template_source": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/template_case",
+    "U_peak_scale": 1.2,
+    "period_scale": 1.0,
+    "nu": 3.5e-06,
+    "endTime": 2.0,
+    "writeInterval": 0.05,
+    "generation_timestamp": "2026-03-29T03:43:02Z"
+  }
+]

@@ -1,0 +1,696 @@
+{
+  "n_samples": 30,
+  "samples_root": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples",
+  "entries": [
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000001.npz",
+      "sample_file": "sample_000001.npz",
+      "case_name": "case_0001",
+      "target_time": 0.2,
+      "actual_time": 0.2,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.2",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0001",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0001_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000002.npz",
+      "sample_file": "sample_000002.npz",
+      "case_name": "case_0001",
+      "target_time": 0.4,
+      "actual_time": 0.4,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.4",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0001",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0001_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000003.npz",
+      "sample_file": "sample_000003.npz",
+      "case_name": "case_0001",
+      "target_time": 0.6,
+      "actual_time": 0.6000000000000001,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.6",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0001",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0001_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000004.npz",
+      "sample_file": "sample_000004.npz",
+      "case_name": "case_0001",
+      "target_time": 0.8,
+      "actual_time": 0.8,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.8",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0001",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0001_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000005.npz",
+      "sample_file": "sample_000005.npz",
+      "case_name": "case_0001",
+      "target_time": 1.0,
+      "actual_time": 1.0,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "1",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0001",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0001_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000006.npz",
+      "sample_file": "sample_000006.npz",
+      "case_name": "case_0002",
+      "target_time": 0.2,
+      "actual_time": 0.2,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.2",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0002",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0002_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000007.npz",
+      "sample_file": "sample_000007.npz",
+      "case_name": "case_0002",
+      "target_time": 0.4,
+      "actual_time": 0.4,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.4",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0002",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0002_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000008.npz",
+      "sample_file": "sample_000008.npz",
+      "case_name": "case_0002",
+      "target_time": 0.6,
+      "actual_time": 0.6000000000000001,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.6",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0002",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0002_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000009.npz",
+      "sample_file": "sample_000009.npz",
+      "case_name": "case_0002",
+      "target_time": 0.8,
+      "actual_time": 0.8,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.8",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0002",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0002_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000010.npz",
+      "sample_file": "sample_000010.npz",
+      "case_name": "case_0002",
+      "target_time": 1.0,
+      "actual_time": 1.0,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "1",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0002",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0002_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000011.npz",
+      "sample_file": "sample_000011.npz",
+      "case_name": "case_0003",
+      "target_time": 0.2,
+      "actual_time": 0.2,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.2",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0003",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0003_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000012.npz",
+      "sample_file": "sample_000012.npz",
+      "case_name": "case_0003",
+      "target_time": 0.4,
+      "actual_time": 0.4,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.4",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0003",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0003_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000013.npz",
+      "sample_file": "sample_000013.npz",
+      "case_name": "case_0003",
+      "target_time": 0.6,
+      "actual_time": 0.6000000000000001,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.6",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0003",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0003_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000014.npz",
+      "sample_file": "sample_000014.npz",
+      "case_name": "case_0003",
+      "target_time": 0.8,
+      "actual_time": 0.8,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.8",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0003",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0003_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000015.npz",
+      "sample_file": "sample_000015.npz",
+      "case_name": "case_0003",
+      "target_time": 1.0,
+      "actual_time": 1.0,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "1",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0003",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0003_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000016.npz",
+      "sample_file": "sample_000016.npz",
+      "case_name": "case_0004",
+      "target_time": 0.2,
+      "actual_time": 0.2,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.2",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0004",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0004_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000017.npz",
+      "sample_file": "sample_000017.npz",
+      "case_name": "case_0004",
+      "target_time": 0.4,
+      "actual_time": 0.4,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.4",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0004",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0004_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000018.npz",
+      "sample_file": "sample_000018.npz",
+      "case_name": "case_0004",
+      "target_time": 0.6,
+      "actual_time": 0.6000000000000001,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.6",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0004",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0004_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000019.npz",
+      "sample_file": "sample_000019.npz",
+      "case_name": "case_0004",
+      "target_time": 0.8,
+      "actual_time": 0.8,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.8",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0004",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0004_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000020.npz",
+      "sample_file": "sample_000020.npz",
+      "case_name": "case_0004",
+      "target_time": 1.0,
+      "actual_time": 1.0,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "1",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0004",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0004_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000021.npz",
+      "sample_file": "sample_000021.npz",
+      "case_name": "case_0005",
+      "target_time": 0.2,
+      "actual_time": 0.2,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.2",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0005",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0005_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000022.npz",
+      "sample_file": "sample_000022.npz",
+      "case_name": "case_0005",
+      "target_time": 0.4,
+      "actual_time": 0.4,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.4",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0005",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0005_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000023.npz",
+      "sample_file": "sample_000023.npz",
+      "case_name": "case_0005",
+      "target_time": 0.6,
+      "actual_time": 0.6000000000000001,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.6",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0005",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0005_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000024.npz",
+      "sample_file": "sample_000024.npz",
+      "case_name": "case_0005",
+      "target_time": 0.8,
+      "actual_time": 0.8,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.8",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0005",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0005_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000025.npz",
+      "sample_file": "sample_000025.npz",
+      "case_name": "case_0005",
+      "target_time": 1.0,
+      "actual_time": 1.0,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "1",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0005",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0005_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000026.npz",
+      "sample_file": "sample_000026.npz",
+      "case_name": "case_0006",
+      "target_time": 0.2,
+      "actual_time": 0.2,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.2",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0006",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0006_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000027.npz",
+      "sample_file": "sample_000027.npz",
+      "case_name": "case_0006",
+      "target_time": 0.4,
+      "actual_time": 0.4,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.4",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0006",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0006_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000028.npz",
+      "sample_file": "sample_000028.npz",
+      "case_name": "case_0006",
+      "target_time": 0.6,
+      "actual_time": 0.6000000000000001,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.6",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0006",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0006_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000029.npz",
+      "sample_file": "sample_000029.npz",
+      "case_name": "case_0006",
+      "target_time": 0.8,
+      "actual_time": 0.8,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "0.8",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0006",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0006_mesh.npz"
+      }
+    },
+    {
+      "sample_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/datasets/samples/sample_000030.npz",
+      "sample_file": "sample_000030.npz",
+      "case_name": "case_0006",
+      "target_time": 1.0,
+      "actual_time": 1.0,
+      "n_cells": 11741,
+      "n_points": 2830,
+      "n_faces": 25210,
+      "patch_names": [
+        "outlet",
+        "inlet",
+        "defaultFaces"
+      ],
+      "bridge_meta": {
+        "openfoam_version": "v2412",
+        "solver_context": "pimpleFoam incompressible transient",
+        "patch_schema": "patch_start_face / patch_n_faces align with patch_names",
+        "time_directory_name": "1",
+        "source_case_path": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/generated_cases/case_0006",
+        "mesh_cache": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/ai_bridge/cache/meshes/case_0006_mesh.npz"
+      }
+    }
+  ]
+}

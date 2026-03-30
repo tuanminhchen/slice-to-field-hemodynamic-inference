@@ -1,0 +1,42 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volVectorField;
+    object      U;
+}
+
+dimensions      [0 1 -1 0 0 0 0];
+
+internalField   uniform (0 0 0);
+
+boundaryField
+{
+    inlet
+    {
+        type            uniformFixedValue;
+        uniformValue    table
+        (
+            (0.00   (0 0 0.000))
+            (0.05   (0 0 0.010))
+            (0.10   (0 0 0.030))
+            (0.20   (0 0 0.060))
+            (0.30   (0 0 0.080))
+            (0.45   (0 0 0.050))
+            (0.60   (0 0 0.020))
+            (0.80   (0 0 0.005))
+            (1.00   (0 0 0.000))
+        );
+        value           uniform (0 0 0);
+    }
+
+    outlet
+    {
+        type            zeroGradient;
+    }
+
+    defaultFaces
+    {
+        type            noSlip;
+    }
+}

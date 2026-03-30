@@ -1,0 +1,19 @@
+{
+  "model": "MLP",
+  "seed": 5,
+  "split_seed": 42,
+  "tag_outputs_by_seed": true,
+  "best_epoch": 13,
+  "best_val_mse": 0.0001724978646961972,
+  "stopped_epoch": 20,
+  "early_stopped": false,
+  "train_samples": 24,
+  "val_samples": 6,
+  "checkpoint": "/home/minh/OpenFOAM/minh-v2412/run/cylinder3D_factory/AITrain/checkpoints/mlp_best_seed5.pt",
+  "val_random_sample_file": "obs_sample_000014.npz",
+  "sample_mse": 0.0002941311686299741,
+  "sample_mae": 0.010141969658434391,
+  "norm_ratio_l2": 5.654343605041504,
+  "mean_abs_pred": 0.010088692419230938,
+  "mean_abs_true": 0.0016957451589405537
+}
